@@ -17,14 +17,14 @@ python skills/aws-cli/scripts/lookup.py context --find agent-context
 Register the marketplace, then install the plugin:
 
 ```
-/plugin marketplace add chrishuffman5/awscliskills
-/plugin install aws-cli@chrishuffman5
+/plugin marketplace add simplistiq-ai/aws-cli
+/plugin install aws-cli@simplistiq-ai
 ```
 
 ### Claude Code (manual)
 
 ```bash
-git clone https://github.com/chrishuffman5/awscliskills.git .claude/plugins/aws-cli/
+git clone https://github.com/simplistiq-ai/aws-cli.git .claude/plugins/aws-cli/
 ```
 
 Auto-discovers the skill via `.claude-plugin/plugin.json`. Just describe what you need — no configuration required.
@@ -41,20 +41,20 @@ cp -r /path/to/awscliskills/skills/aws-cli skills/
 That's it — one directory gives you the guides and command catalog. Or track it with git subtree so it stays synced with updates:
 
 ```bash
-git subtree add --prefix=skills/aws-cli https://github.com/chrishuffman5/awscliskills.git main --squash
+git subtree add --prefix=skills/aws-cli https://github.com/simplistiq-ai/aws-cli.git main --squash
 ```
 
 ### Other platforms
 
 ```bash
 # GitHub Copilot CLI
-copilot plugin install chrishuffman5/awscliskills
+copilot plugin install simplistiq-ai/aws-cli
 
 # OpenAI Codex CLI
-git clone https://github.com/chrishuffman5/awscliskills.git ~/.codex/skills/aws-cli/
+git clone https://github.com/simplistiq-ai/aws-cli.git ~/.codex/skills/aws-cli/
 
 # Gemini CLI (extension support still maturing)
-gemini extensions install https://github.com/chrishuffman5/awscliskills
+gemini extensions install https://github.com/simplistiq-ai/aws-cli
 ```
 
 ### Verify

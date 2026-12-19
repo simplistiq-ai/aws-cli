@@ -1,13 +1,13 @@
 {
   "name": "aws-cli",
   "description": "AWS CLI v2 resource workflows, offline command and parameter lookup, and service changes through 2.44.5.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
     "name": "Christopher Huffman",
     "email": "50709169+chrishuffman5@users.noreply.github.com"
   },
-  "homepage": "https://github.com/chrishuffman5/awscliskills",
-  "repository": "https://github.com/chrishuffman5/awscliskills",
+  "homepage": "https://github.com/simplistiq-ai/aws-cli",
+  "repository": "https://github.com/simplistiq-ai/aws-cli",
   "license": "MIT",
   "keywords": [
     "aws",
